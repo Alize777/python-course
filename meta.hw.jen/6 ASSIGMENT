@@ -1,0 +1,209 @@
+
+                                     6 ASSIGMENT
+
+
+
+                                     
+# 1. Convert string to uppercase
+
+text = input("Enter a string: ")
+print(text.upper())
+
+# Объяснение:
+# input() получает текст от пользователя.
+# upper() делает все буквы заглавными.
+# print() выводит результат.
+
+
+
+
+
+# 2. Count consonants
+
+text = input("Enter a string: ")
+count = 0
+
+for letter in text:
+    if letter.isalpha() and letter not in "aeiou":
+        count = count + 1
+
+print("Consonants =", count)
+
+# Объяснение:
+# count = 0 создаёт счётчик.
+# for проверяет каждую букву.
+# isalpha() проверяет, что символ является буквой.
+# not in "aeiou" проверяет, что буква не гласная.
+# count = count + 1 увеличивает счётчик.
+
+
+
+
+
+
+
+
+
+# 3. Count vowels
+
+text = input("Enter a string: ")
+count = 0
+
+for letter in text:
+    if letter in "aeiou":
+        count = count + 1
+
+print("Vowels =", count)
+
+# Объяснение:
+# count = 0 создаёт счётчик.
+# for проверяет каждую букву.
+# in "aeiou" проверяет, является ли буква гласной.
+# Если да, счётчик увеличивается на 1.
+
+
+# 4. Count words
+
+text = input("Enter a string: ")
+words = text.split()
+
+print("Words =", len(words))
+
+# Объяснение:
+# split() разделяет предложение на слова.
+# len() считает количество слов.
+# print() выводит результат.
+
+
+# 5. First non-repeating character
+
+text = input("Enter a string: ")
+
+for letter in text:
+    if text.count(letter) == 1:
+        print(letter)
+        break
+
+# Объяснение:
+# for проверяет каждый символ.
+# count() считает, сколько раз он встречается.
+# Если символ встречается один раз, выводим его.
+# break останавливает цикл.
+
+
+# 6. Remove all digits
+
+text = input("Enter a string: ")
+result = ""
+
+for letter in text:
+    if not letter.isdigit():
+        result = result + letter
+
+print(result)
+
+# Объяснение:
+# result = "" создаёт пустую строку.
+# for проверяет каждый символ.
+# isdigit() проверяет, является ли символ цифрой.
+# Если это не цифра, добавляем символ в result.
+
+
+# 7. Replace spaces with underscores
+
+text = input("Enter a string: ")
+print(text.replace(" ", "_"))
+
+# Объяснение:
+# replace() заменяет один символ другим.
+# Здесь пробел заменяется нижним подчёркиванием.
+
+
+# 8. Reverse a string
+
+text = input("Enter a string: ")
+print(text[::-1])
+
+# Объяснение:
+# [::-1] переворачивает строку.
+# Например, python превращается в nohtyp.
+
+
+# 9. Check palindrome
+
+text = input("Enter a string: ")
+
+if text == text[::-1]:
+    print("Palindrome")
+else:
+    print("Not palindrome")
+
+# Объяснение:
+# Сравниваем обычную строку с перевёрнутой.
+# Если они одинаковые, выводим Palindrome.
+# Иначе выводим Not palindrome.
+
+
+# 10. Find the longest word
+
+text = input("Enter a string: ")
+words = text.split()
+
+longest = ""
+
+for word in words:
+    if len(word) > len(longest):
+        longest = word
+
+print(longest)
+
+# Объяснение:
+# split() разделяет предложение на слова.
+# longest = "" создаёт пустую строку.
+# for проверяет каждое слово.
+# len() считает количество букв.
+# Если слово длиннее предыдущего, сохраняем его.
+
+
+# 11. Title Case
+
+text = input("Enter a string: ")
+print(text.title())
+
+# Объяснение:
+# title() делает первую букву каждого слова заглавной.
+
+
+# 12. Simple arithmetic expression
+
+text = input("Enter expression: ")
+
+a, operator, b = text.split()
+
+a = float(a)
+b = float(b)
+
+if operator == "+":
+    print(a + b)
+
+elif operator == "-":
+    print(a - b)
+
+elif operator == "*":
+    print(a * b)
+
+elif operator == "/":
+    if b != 0:
+        print(a / b)
+    else:
+        print("Cannot divide by zero")
+
+# Объяснение:
+# split() разделяет выражение на три части.
+# a — первое число.
+# operator — математический знак.
+# b — второе число.
+# float() превращает текст в число.
+# if и elif проверяют математический знак.
+# Выполняется нужное математическое действие.
+# Проверяем, чтобы нельзя было делить на ноль.
