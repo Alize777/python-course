@@ -1,0 +1,170 @@
+ТАЛАЙБЕКОВА АЛИЗЕ КБ 25-9
+
+
+
+
+
+
+
+
+
+
+
+
+
+# 1. Print Strip
+
+def printStrip(n, char):
+    for i in range(n):
+        print(char, end="")
+    print()
+
+n = int(input())
+printStrip(n, '#')
+
+
+# 2. Print Hollow Square
+
+def printHollowSquare(n):
+    for i in range(n):
+        for j in range(n):
+            if i == 0 or i == n - 1 or j == 0 or j == n - 1:
+                print('*', end='')
+            else:
+                print(' ', end='')
+        print()
+
+n = int(input())
+printHollowSquare(n)
+
+
+# 3. Print Inverted Pyramid
+
+def printInvertedPyramid(n):
+    for i in range(n, 0, -1):
+        print('*' * i)
+
+n = int(input())
+printInvertedPyramid(n)
+
+
+# 4. Rectangle Area
+
+def rectangle_area(width, height):
+    return width * height
+
+width = 4
+height = 5
+
+print("Area =", rectangle_area(width, height))
+
+
+# 5. Count Even Numbers
+
+def is_even(n):
+    return n % 2 == 0
+
+N = int(input())
+count = 0
+
+for i in range(1, N + 1):
+    if is_even(i):
+        count += 1
+
+print("Even count =", count)
+
+
+# 6. Maximum of Three Numbers
+
+def max_of_three(a, b, c):
+    if a >= b and a >= c:
+        return a
+    elif b >= a and b >= c:
+        return b
+    else:
+        return c
+
+a = 14
+b = 29
+c = 19
+
+print("Max =", max_of_three(a, b, c))
+
+
+# 7. Celsius to Fahrenheit
+
+def celsius_to_fahrenheit(c):
+    return c * 1.8 + 32
+
+c = 25
+
+print("Fahrenheit =", celsius_to_fahrenheit(c))
+
+
+# 8. Factorial
+
+def factorial(n):
+    result = 1
+
+    for i in range(1, n + 1):
+        result *= i
+
+    return result
+
+n = int(input())
+
+print("Factorial =", factorial(n))
+
+
+# 9. Sum of Digits
+
+def sum_of_digits(n):
+    n = abs(n)
+    total = 0
+
+    while n > 0:
+        total += n % 10
+        n //= 10
+
+    return total
+
+n = int(input())
+
+print("Digit sum =", sum_of_digits(n))
+
+
+# 10. Count Divisors
+
+def count_divisors(n):
+    count = 0
+
+    for i in range(1, n + 1):
+        if n % i == 0:
+            count += 1
+
+    return count
+
+n = int(input())
+
+print("Divisors count =", count_divisors(n))
+
+
+# 11. Print Prime Numbers
+
+def is_prime(n):
+    if n <= 1:
+        return False
+
+    for i in range(2, n):
+        if n % i == 0:
+            return False
+
+    return True
+
+M = int(input())
+
+for i in range(2, M + 1):
+    if is_prime(i):
+        print(i, end=' ')
+
+print()
